@@ -1,0 +1,4 @@
+treatment,patients_with,patients_without,rate_with_pct,rate_without_pct,difference_points,relative_risk,rr_ci_low,rr_ci_high,chi_square,p_value,p_value_bonferroni,cramers_v,significant
+HbA1c test done during stay,12845,57125,8.39,9.1,-0.71,0.922,0.866,0.982,6.45,0.011093162536955147,0.03327948761086544,0.0096,True
+Diabetes medication changed,31489,38481,9.44,8.59,0.84,1.098,1.048,1.151,15.1,0.00010203282851196177,0.0003060984855358853,0.0147,True
+On diabetes medication,53291,16679,9.42,7.55,1.87,1.247,1.176,1.324,54.27,1.7477759041717899e-13,5.24332771251537e-13,0.0278,True

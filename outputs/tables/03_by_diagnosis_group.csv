@@ -1,0 +1,10 @@
+diagnosis_group,patients,readmitted_within_30_days,readmission_rate_pct,share_of_all_readmissions_pct
+Injury,4692,506,10.78,8.1
+Circulatory,21383,2067,9.67,32.9
+Diabetes,5748,524,9.12,8.3
+Neoplasms,2538,230,9.06,3.7
+Genitourinary,3440,309,8.98,4.9
+Other,12132,1089,8.98,17.3
+Musculoskeletal,4064,341,8.39,5.4
+Digestive,6487,520,8.02,8.3
+Respiratory,9486,691,7.28,11.0

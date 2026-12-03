@@ -1,0 +1,15 @@
+feature,auc_drop,auc_drop_std
+Prior inpatient stays,0.0375,0.0029
+Length of stay,0.0198,0.0043
+Age,0.0118,0.0043
+Diagnosis group,0.0111,0.0021
+On diabetes medication,0.0072,0.0016
+Department,0.0071,0.0022
+Number of diagnoses,0.0038,0.0031
+Prior emergency visits,0.0029,0.001
+Lab procedures,0.0023,0.0013
+Medications,0.0015,0.0005
+HbA1c test done,0.0003,0.0003
+Procedures,0.0002,0.0006
+Prior outpatient visits,0.0002,0.0002
+Medication changed,-0.0002,0.0004

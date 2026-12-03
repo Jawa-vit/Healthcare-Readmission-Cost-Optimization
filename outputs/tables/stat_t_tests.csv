@@ -1,0 +1,4 @@
+measure,mean_readmitted,mean_not_readmitted,difference,t_statistic,p_value_t_test,p_value_mann_whitney,cohens_d
+Length of stay (days),4.8,4.22,0.58,14.28,1.0869387721042559e-45,1.6775355222899773e-56,0.193
+Number of medications,16.63,15.57,1.06,9.59,1.202234130746136e-21,1.5241999312859405e-29,0.127
+Number of diagnoses,7.51,7.2,0.32,12.9,1.0723018108242386e-37,6.215898302031957e-30,0.165

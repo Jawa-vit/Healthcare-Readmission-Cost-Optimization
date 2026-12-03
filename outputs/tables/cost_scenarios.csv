@@ -1,0 +1,7 @@
+group,patients,readmissions,current_cost_usd,reduction_pct,readmissions_avoided,savings_usd
+All patients,69970,6277,95410400,10,628,9541040
+All patients,69970,6277,95410400,20,1255,19082080
+All patients,69970,6277,95410400,30,1883,28623120
+"High-risk group (age 60+, stay of 6+ days)",13681,1670,25384000,10,167,2538400
+"High-risk group (age 60+, stay of 6+ days)",13681,1670,25384000,20,334,5076800
+"High-risk group (age 60+, stay of 6+ days)",13681,1670,25384000,30,501,7615200

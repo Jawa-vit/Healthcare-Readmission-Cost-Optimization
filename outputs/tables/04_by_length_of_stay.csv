@@ -1,0 +1,5 @@
+los_bucket,patients,readmitted_within_30_days,readmission_rate_pct,avg_medications
+1. 1-2 days,22646,1618,7.14,11.6
+2. 3-5 days,28607,2511,8.78,15.4
+3. 6-9 days,13705,1581,11.54,19.9
+4. 10-14 days,5012,567,11.31,24.2

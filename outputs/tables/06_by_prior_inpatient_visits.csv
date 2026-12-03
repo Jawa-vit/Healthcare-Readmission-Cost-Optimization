@@ -1,0 +1,4 @@
+prior_inpatient_stays,patients,readmitted_within_30_days,readmission_rate_pct
+0 prior stays,61779,5015,8.12
+1 prior stay,5794,747,12.89
+2 or more prior stays,2397,515,21.49

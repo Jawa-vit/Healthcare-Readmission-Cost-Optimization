@@ -1,0 +1,11 @@
+age_group,diagnosis_group,los_bucket,patients,readmitted_within_30_days,readmission_rate_pct,lift_vs_overall
+3. 60-79,Diabetes,3. 6-9 days,414,67,16.18,1.8
+3. 60-79,Injury,3. 6-9 days,448,70,15.63,1.74
+4. 80 and over,Other,3. 6-9 days,582,80,13.75,1.53
+4. 80 and over,Injury,2. 3-5 days,614,83,13.52,1.51
+3. 60-79,Circulatory,4. 10-14 days,815,110,13.5,1.5
+3. 60-79,Musculoskeletal,3. 6-9 days,311,39,12.54,1.4
+4. 80 and over,Circulatory,3. 6-9 days,968,119,12.29,1.37
+4. 80 and over,Respiratory,3. 6-9 days,490,60,12.24,1.36
+3. 60-79,Other,3. 6-9 days,1097,133,12.12,1.35
+3. 60-79,Injury,2. 3-5 days,1009,122,12.09,1.35
